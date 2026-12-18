@@ -44,7 +44,7 @@ for (const [i, [, href]] of buttons.entries()) {
   const event = { target: { closest: (selector) => selector.startsWith("a[") ? link : null } };
   calls.length = 0;
   handlers.forEach(cb => cb(event));
-  assert.deepEqual(calls, [[114825074, "reachGoal", "cert_order"], [114825074, "reachGoal", channels[i]]]);
+  assert.deepEqual(calls, [[115181656, "reachGoal", "cert_order"], [115181656, "reachGoal", channels[i]]]);
 }
 context.location.pathname = "/";
 calls.length = 0;
